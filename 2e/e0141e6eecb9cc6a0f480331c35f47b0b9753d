@@ -1,0 +1,38 @@
+src/mode.ts
+  s_d678217657e5bc::t_fc32d04b8daab3 1-32
+tests/handler.test.ts
+  s_d678217657e5bc::t_96515a7a5584ed 543,546-576
+  s_d678217657e5bc::t_7cb3ebf43b3d5e 544-545
+tests/mode.test.ts
+  s_d678217657e5bc::t_029860498e1935 1-42
+tests/index.test.ts
+  s_d678217657e5bc::t_eb694fdf1a02ff 219-247
+README.md
+  s_d678217657e5bc::t_e70735aef962d5 127
+CHANGELOG.md
+  s_d678217657e5bc::t_c8be32b0c947b6 7-10
+src/client.ts
+  s_d678217657e5bc::t_cc63b9f6fe0fd4 4
+  s_d678217657e5bc::t_8aeae395e6e129 37
+src/index.ts
+  s_d678217657e5bc::t_3f6a5da924a4bc 24
+  s_d678217657e5bc::t_08bd06c083eda6 47
+  s_d678217657e5bc::t_6361170ee484da 37-38
+  s_d678217657e5bc::t_f0558c93393d44 99-106
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2ee0141e6eecb9cc6a0f480331c35f47b0b9753d",
+  "prompts": {},
+  "sessions": {
+    "s_d678217657e5bc": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "1178d2b6-0547-43f3-b6cd-869614f1735c",
+        "model": "default"
+      },
+      "human_author": "Cesar Delgado <beettlle@gmail.com>"
+    }
+  }
+}
